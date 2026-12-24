@@ -1,0 +1,55 @@
+ЛИЦЕНЗ ЗА ПОЛЗВАНЕ НА „ИВОД“
+Copyright (c) 2026 Ивайло (github.com/psihotest0-dot). Всички права запазени.
+
+Този лиценз важи за програмите „Ивод Архив“ и „Ивод PDF“ и за общия им
+инсталатор Ivod-Setup.exe („Програмата“).
+
+1. Какво е позволено
+   Всеки може безплатно да сваля, инсталира и ползва Програмата, вкъщи и на
+   работа, на колкото компютъра иска. Всеки може да споделя инсталатора
+   безплатно, ако е непроменен и е заедно с този лиценз.
+
+2. Какво не е позволено без писмено съгласие на автора
+   - да се продава Програмата или да се взимат пари за достъп до нея;
+   - да се разпространява променен вариант на Програмата;
+   - да се представя Програмата за чужда или да се маха името на автора.
+
+3. Чужди части
+   Програмата съдържа свободни части от други автори, например 7-Zip,
+   acefile, Python, .NET, PDFium, qpdf и Tesseract. За тях важат техните
+   собствени лицензи, които се инсталират заедно с Програмата в папките
+   „licenses“ и „engines“. Нищо в този лиценз не ограничава правата, които
+   те дават, включително правото да се променя такава част и да се изследва
+   Програмата, когато лицензът на частта го изисква.
+
+4. Без гаранция
+   Програмата се дава „както е“, без никакви гаранции. Доколкото законът
+   позволява, авторът не отговаря за щети от ползването ѝ, включително за
+   загубени или повредени файлове.
+
+-------------------------------------------------------------------------------
+
+IVOD LICENSE (English translation; the Bulgarian text above prevails)
+Copyright (c) 2026 Ivaylo (github.com/psihotest0-dot). All rights reserved.
+
+This license covers the programs "Ivod Arhiv" and "Ivod PDF" and their common
+installer Ivod-Setup.exe (the "Software").
+
+1. Anyone may download, install and use the Software free of charge, at home
+   and at work, on any number of computers. Anyone may share the installer free
+   of charge, provided it is unmodified and accompanied by this license.
+
+2. Without the author's written consent, no one may sell the Software or charge
+   for access to it, distribute a modified version of it, present it as someone
+   else's work, or remove the author's name.
+
+3. The Software includes free components by other authors, such as 7-Zip,
+   acefile, Python, .NET, PDFium, qpdf and Tesseract. They are covered by their
+   own licenses, which are installed with the Software in the "licenses" and
+   "engines" folders. Nothing in this license limits the rights they grant,
+   including the right to modify such a component and to reverse engineer the
+   Software where the component's license requires it.
+
+4. The Software is provided "as is", without warranty of any kind. To the extent
+   permitted by law, the author is not liable for any damage arising from its
+   use, including lost or damaged files.
